@@ -15,8 +15,8 @@ output "arn_da_sua_vpc" {
 
 output "nome_da_sua_vpc" {
     description = "Nome da VPC" 
-    value = aws_vpc.clc_vpc.tags["Name"]
-
+    value = var.vpc_name
+        sensitive = true
 }
 
 output "vpc_id" {
