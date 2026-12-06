@@ -1,11 +1,11 @@
 variable "env" {
     type = string
-    default = "homol"
+    default = "prd"
 }
 
 variable "vpc_name" {
     type = string
-    default = "terraform_vpc"
+    default = "manoel-tf"
 }
 
 variable "pub_subnet_1a_name" {
