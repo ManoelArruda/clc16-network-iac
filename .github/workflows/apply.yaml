@@ -12,14 +12,6 @@ env:
   AWS_SESSION_TOKEN: ${{ secrets.AWS_SESSION_TOKEN }}
 
 jobs:
-name: Checkov
-on:
-  pull_request:
-    branches:
-      - main
-    types: [opened, synchronize, reopened]
-
-jobs:
   Checkov:
     name: 'Check TF Vuls'
     runs-on: ubuntu-latest
